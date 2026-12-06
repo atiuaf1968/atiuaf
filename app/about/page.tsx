@@ -96,11 +96,11 @@ export default function AboutPage() {
               </h2>
 
               <p className="text-base text-gray-700 leading-relaxed">
-                Student Power traces its foundational roots to **January 20, 1968 (20th Shawwal 1387 A.H.)**, when pioneering student leaders assembled in Karachi to establish an ideological, democratic, and moral movement for Muslim youth: **Anjuman Talaba-e-Islam (ATI)**.
+                Student Power traces its foundational roots to January 20, 1968 (20th Shawwal 1387 A.H.), when pioneering student leaders assembled in Karachi to establish an ideological, democratic, and moral movement for Muslim youth: Anjuman Talaba-e-Islam (ATI).
               </p>
 
               <p className="text-base text-gray-700 leading-relaxed">
-                Unlike student bodies driven by partisan political interests, Student Power was built on two non-negotiable pillars: **Ishq-e-Rasool (Love and Reverence for the Holy Prophet Muhammad PBUH)** and the **Defense of Student Rights & Academic Dignity**. Over more than half a century, the movement has educated generations of scholars, doctors, engineers, civil servants, and thinkers who serve society with unyielding ethical rectitude.
+                Unlike student bodies driven by partisan political interests, Student Power was built on two non-negotiable pillars: Ishq-e-Rasool (Love and Reverence for the Holy Prophet Muhammad PBUH) and the Defense of Student Rights & Academic Dignity. Over more than half a century, the movement has educated generations of scholars, doctors, engineers, civil servants, and thinkers who serve society with unyielding ethical rectitude.
               </p>
 
               <div className="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
